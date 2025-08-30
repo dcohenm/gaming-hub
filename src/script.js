@@ -1,13 +1,10 @@
-// Contador de visitantes simple (simulado)
 function updateVisitorCount() {
     const visitorsElement = document.getElementById('visitors');
     
-    // Simular contador (en producción usarías analytics reales)
     const baseCount = 1247;
     const randomAddition = Math.floor(Math.random() * 50);
     const totalVisitors = baseCount + randomAddition;
     
-    // Animación de contador
     let current = 0;
     const increment = Math.ceil(totalVisitors / 50);
     
@@ -21,19 +18,16 @@ function updateVisitorCount() {
     }, 30);
 }
 
-// Efectos de hover en las cartas
 function addCardEffects() {
     const cards = document.querySelectorAll('.game-card');
     
     cards.forEach(card => {
         card.addEventListener('mouseenter', () => {
-            // Efecto de partículas (opcional)
             createParticles(card);
         });
     });
 }
 
-// Crear partículas decorativas
 function createParticles(element) {
     const rect = element.getBoundingClientRect();
     const particleCount = 5;
@@ -59,7 +53,6 @@ function createParticles(element) {
     }
 }
 
-// Crear animación CSS para partículas
 const style = document.createElement('style');
 style.textContent = `
     @keyframes particle-float {
@@ -75,14 +68,24 @@ style.textContent = `
 `;
 document.head.appendChild(style);
 
-// Inicializar cuando cargue la página
 document.addEventListener('DOMContentLoaded', () => {
+
+    // Cache busting automático para desarrollo
+    const isDev = window.location.hostname === 'deivc.lat';
+    
+    if (isDev) {
+        const timestamp = new Date().getTime();
+        const cssLink = document.querySelector('link[rel="stylesheet"]');
+        if (cssLink) {
+            cssLink.href = cssLink.href.split('?')[0] + '?v=' + timestamp;
+        }
+    }
+
     updateVisitorCount();
     addCardEffects();
     
-    // Easter egg: Konami Code
     let konamiCode = [];
-    const sequence = [38, 38, 40, 40, 37, 39, 37, 39, 66, 65]; // ↑↑↓↓←→←→BA
+    const sequence = [38, 38, 40, 40, 37, 39, 37, 39, 66, 65]; 
     
     document.addEventListener('keydown', (e) => {
         konamiCode.push(e.keyCode);
@@ -91,7 +94,6 @@ document.addEventListener('DOMContentLoaded', () => {
         }
         
         if (konamiCode.join(',') === sequence.join(',')) {
-            // Easter egg activado
             document.body.style.animation = 'rainbow 2s infinite';
             setTimeout(() => {
                 document.body.style.animation = '';
@@ -101,7 +103,6 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 });
 
-// CSS para el easter egg
 const rainbowStyle = document.createElement('style');
 rainbowStyle.textContent = `
     @keyframes rainbow {

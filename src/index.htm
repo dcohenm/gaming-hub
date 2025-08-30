@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎮 Gaming Hub - David Cohen</title>
+    <meta name="description" content="Colección de juegos web desarrollados con TypeScript">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="stars"></div>
+    <div class="container">
+        <header class="hero">
+            <h1 class="main-title">
+                <span class="emoji">🎮</span>
+                <span class="text">Gaming Hub</span>
+            </h1>
+            <p class="subtitle">Juegos web desarrollados con <span class="highlight">TypeScript</span></p>
+            <p class="author">Por <span class="name">David Cohen</span></p>
+        </header>
+
+        <main class="games-grid">
+            <div class="game-card" data-game="tic">
+                <div class="card-header">
+                    <span class="game-icon">🎯</span>
+                    <h2>Tic Tac Toe</h2>
+                </div>
+                <div class="card-content">
+                    <p>El clásico juego de estrategia. ¿Puedes ganar al rival?</p>
+                    <div class="tech-stack">
+                        <span class="tech">TypeScript</span>
+                        <span class="tech">Canvas</span>
+                        <span class="tech">CSS Grid</span>
+                    </div>
+                </div>
+                <div class="card-actions">
+                    <a href="https://tic.deivc.lat" class="play-btn" target="_blank">
+                        <span>🚀 Jugar</span>
+                    </a>
+                    <span class="status online">Online</span>
+                </div>
+            </div>
+
+            <div class="game-card" data-game="snake">
+                <div class="card-header">
+                    <span class="game-icon">🐍</span>
+                    <h2>Snake Game</h2>
+                </div>
+                <div class="card-content">
+                    <p>¡El clásico serpiente! Come, crece y evita chocarte contigo mismo.</p>
+                    <div class="tech-stack">
+                        <span class="tech">TypeScript</span>
+                        <span class="tech">HTML5 Canvas</span>
+                        <span class="tech">Game Loop</span>
+                    </div>
+                </div>
+                <div class="card-actions">
+                    <a href="https://snake.deivc.lat" class="play-btn" target="_blank">
+                        <span>🚀 Jugar</span>
+                    </a>
+                    <span class="status online">Online</span>
+                </div>
+            </div>
+
+            <!-- Próximos juegos (preview) -->
+            <div class="game-card coming-soon" data-game="memory">
+                <div class="card-header">
+                    <span class="game-icon">🧠</span>
+                    <h2>Memory Game</h2>
+                </div>
+                <div class="card-content">
+                    <p>Pon a prueba tu memoria encontrando las parejas.</p>
+                    <div class="tech-stack">
+                        <span class="tech">TypeScript</span>
+                        <span class="tech">Animations</span>
+                        <span class="tech">Timers</span>
+                    </div>
+                </div>
+                <div class="card-actions">
+                    <div class="coming-soon-btn">
+                        <span>⏳ Próximamente</span>
+                    </div>
+                    <span class="status development">En desarrollo</span>
+                </div>
+            </div>
+
+            <div class="game-card coming-soon" data-game="tetris">
+                <div class="card-header">
+                    <span class="game-icon">🟨</span>
+                    <h2>Tetris</h2>
+                </div>
+                <div class="card-content">
+                    <p>El legendario juego de bloques que desafía tu velocidad.</p>
+                    <div class="tech-stack">
+                        <span class="tech">TypeScript</span>
+                        <span class="tech">Matrix Logic</span>
+                        <span class="tech">Physics</span>
+                    </div>
+                </div>
+                <div class="card-actions">
+                    <div class="coming-soon-btn">
+                        <span>⏳ Próximamente</span>
+                    </div>
+                    <span class="status development">Planeado</span>
+                </div>
+            </div>
+        </main>
+
+        <section class="stats-section">
+            <h3>📊 Estadísticas del Hub</h3>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <span class="stat-number">2</span>
+                    <span class="stat-label">Juegos Online</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">2</span>
+                    <span class="stat-label">En Desarrollo</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">100%</span>
+                    <span class="stat-label">TypeScript</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number" id="visitors">---</span>
+                    <span class="stat-label">Visitantes</span>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <div class="footer-content">
+                <p>🚀 Desarrollado con mucho <span class="coffee">☕</span></p>
+                <div class="social-links">
+                    <span>Sígueme en:</span>
+                    <a href="https://github.com/dcohenm" target="_blank" class="social-link">GitHub</a>
+                </div>
+                <p class="tech-note">
+                    Stack: TypeScript • HTML5 Canvas • CSS Grid • Nginx • Let's Encrypt
+                </p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

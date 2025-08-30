@@ -1,0 +1,10 @@
+{
+    "name": "gaming-hub",
+    "version": "1.0.0",
+    "description": "Hub central para todos mis juegos web",
+    "main": "src/index.html",
+    "scripts": {
+      "serve": "python3 -m http.server 8000 --directory src"
+    },
+    "author": "David Cohen"
+  }
